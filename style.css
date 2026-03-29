@@ -1,0 +1,379 @@
+.desktop {
+  background-color: #ecfcff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 101px;
+  background-color: #3598aa;
+  transform: rotate(180deg);
+}
+
+.desktop .image {
+  top: 26px;
+  left: 900px;
+  width: 288px;
+  height: 50px;
+  aspect-ratio: 5.76;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 101px;
+  left: 0;
+  width: 1440px;
+  height: 258px;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 283px;
+  left: 437px;
+  font-family: "Open Sans Condensed-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 182px;
+  left: 40px;
+  width: 1008px;
+  height: 71px;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 279px;
+  left: 44px;
+  width: 114px;
+  font-family: "Open Sans Condensed-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 283px;
+  left: 248px;
+  font-family: "Open Sans Condensed-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 278px;
+  left: 599px;
+  font-family: "Open Sans Condensed-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 393px;
+  left: 85px;
+  width: 199px;
+  height: 60px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid;
+  border-color: #010101;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: 393px;
+  left: 300px;
+  width: 199px;
+  height: 60px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid;
+  border-color: #010101;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  top: 393px;
+  left: 515px;
+  width: 305px;
+  height: 60px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid;
+  border-color: #010101;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 406px;
+  left: 101px;
+  width: 210px;
+  font-family: "Arial-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 406px;
+  left: 311px;
+  width: 210px;
+  font-family: "Arial-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 406px;
+  left: 528px;
+  width: 210px;
+  font-family: "Arial-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  top: 398px;
+  left: 1364px;
+  width: 56px;
+  height: 56px;
+  background-color: #fffafa;
+  border-radius: 10px;
+  border: 1px solid;
+  border-color: #000000;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  top: 910px;
+  left: 1368px;
+  width: 56px;
+  height: 56px;
+  background-color: #ffffff;
+  border-radius: 50px;
+  border: 1px solid;
+  border-color: #000000;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 102px;
+  left: 63px;
+  width: 345px;
+  font-family: "Vampiro One-Regular", Helvetica;
+  font-weight: 400;
+  color: #6b7b96;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .image-2 {
+  top: 512px;
+  left: 85px;
+  width: 290px;
+  height: 401px;
+  aspect-ratio: 0.72;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .image-3 {
+  top: 512px;
+  left: 408px;
+  width: 289px;
+  height: 402px;
+  aspect-ratio: 0.72;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .image-4 {
+  top: 511px;
+  left: 730px;
+  width: 290px;
+  height: 402px;
+  aspect-ratio: 0.72;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .image-5 {
+  top: 512px;
+  left: 1053px;
+  width: 291px;
+  height: 403px;
+  aspect-ratio: 0.72;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .facebook {
+  position: absolute;
+  top: 27px;
+  left: 1183px;
+  width: 48px;
+  height: 48px;
+}
+
+.desktop .instagram {
+  position: absolute;
+  top: 27px;
+  left: 1276px;
+  width: 48px;
+  height: 48px;
+}
+
+.desktop .phone {
+  position: absolute;
+  top: 27px;
+  left: 1369px;
+  width: 48px;
+  height: 48px;
+}
+
+.desktop .search {
+  position: absolute;
+  top: 188px;
+  left: 975px;
+  width: 49px;
+  height: 49px;
+}
+
+.desktop .shopping-cart {
+  position: absolute;
+  top: 175px;
+  left: 1249px;
+  width: 75px;
+  height: 75px;
+}
+
+.desktop .message-circle {
+  position: absolute;
+  top: 175px;
+  left: 1355px;
+  width: 75px;
+  height: 75px;
+}
+
+.desktop .keyboard-arrow-up {
+  position: absolute;
+  top: 308px;
+  left: 136px;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-2 {
+  top: 308px;
+  left: 734px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-3 {
+  top: 409px;
+  left: 240px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-4 {
+  top: 409px;
+  left: 455px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-5 {
+  top: 409px;
+  left: 783px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-6 {
+  top: 308px;
+  left: 491px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .keyboard-arrow-up-7 {
+  top: 308px;
+  left: 323px;
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  aspect-ratio: 1;
+}
+
+.desktop .sliders {
+  position: absolute;
+  top: 402px;
+  left: 23px;
+  width: 38px;
+  height: 38px;
+}
+
+.desktop .filter {
+  position: absolute;
+  top: 409px;
+  left: 1373px;
+  width: 40px;
+  height: 40px;
+}
+
+.desktop .arrow-up {
+  position: absolute;
+  top: 914px;
+  left: 1373px;
+  width: 48px;
+  height: 48px;
+}
